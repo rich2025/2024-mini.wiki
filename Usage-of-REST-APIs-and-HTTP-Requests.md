@@ -9,7 +9,7 @@
 * A POST endpoint is used to retrieve user data from the request.
 * A GET endpoint is used to request user data, and responds with the data in a JSON format.
 
-## Pi Micro Interface
+## Raspberry Pi Pico Interface
 ### Data Collection
 * Response time statistics are sent to a Realtime Database in Firebase using a PUT request. The data is formatted as JSON.
 ### User Identification
