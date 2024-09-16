@@ -1,7 +1,8 @@
 ##  Frontend
-### Authentication with Firebase
-* Firebase Authentication is used to manage user sign-in and sign-out. Additionally, their user details are used to label response data sent to the Firebase Realtime Database.
-* A REST API call is made using Axios to store user information. The POST request sends user data to locally hosted Flask server in the backend.
+### Authentication with Firebase through Google
+* Firebase Authentication is used to manage user sign-in and sign-out. Users can log in directly through a popup with their Google account. 
+  Additionally, their user details are used to label response data sent to the Firebase Realtime Database.
+* A REST API call is made using Axios to store user information. The POST request sends user data to a locally hosted Flask server in the backend.
 
 ##  Backend
 ### Handling API Requests
