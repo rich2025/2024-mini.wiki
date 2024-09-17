@@ -1,3 +1,4 @@
+Use HTTP Requests to interface with the REST API in order to retrieve and store user data.
 ##  Frontend
 ### Authentication with Firebase through Google
 * Firebase Authentication is used to manage user sign-in and sign-out. Users can log in directly through a popup with their Google account. 
